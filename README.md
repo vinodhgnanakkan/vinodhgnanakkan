@@ -1,2 +1,2 @@
 # About Me
-IT Solution Delivery Co-op, Digital Experience Team
+Full-Stack Engineer Co-op, Digital Experience Team
